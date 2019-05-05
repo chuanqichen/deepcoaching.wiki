@@ -1,5 +1,3 @@
-# Sports Coaching from Pose Estimation
-
 ## Problem
 
 Good form is essential to success and safety in sports, and a role of a coach is to help athletes perfect their form. We hope to aid this process using visual recognition techniques. Specifically, we want to see if pose estimation state of the art is accurate enough for this task. By building and utilizing a pose estimation model, we can compare an amateur’s technique to that of a pro, and provide suggestions for improvement. We have golf in mind, since the swing can easily be broken down into a series of poses, but we hope our methods are generic.
