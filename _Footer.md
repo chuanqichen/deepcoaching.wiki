@@ -25,5 +25,6 @@ We will do qualitative analysis of our results by looking into particular instan
 ## Reference
 
 1. DensePose: Dense Human Pose Estimation In The Wild, Guler et al. https://arxiv.org/pdf/1802.00434.pdf 
-2. Deep High Resolution Representation Learning for Human Pose Estimation, Sun et al. https://arxiv.org/pdf/1902.09212v1.pdf Pose Guided Person Image Generation, Ma et al. https://arxiv.org/pdf/1705.09368.pdf 3. Mask R-CNN, He et al. https://arxiv.org/pdf/1703.06870.pdf Simple Baselines for Human Pose Estimation and Tracking, Xiao et al. http://openaccess.thecvf.com/content_ECCV_2018/papers/Bin_Xiao_Simple_Baselines_for_ECCV_2018_paper.pdf 
-4. Kinematic Pose Rectification for Performance Analysis and Retrieval in Sports, Zecha et al. http://openaccess.thecvf.com/content_cvpr_2018_workshops/papers/w34/Zecha_Kinematic_Pose_Rectification_CVPR_2018_paper.pdf
+2. Deep High Resolution Representation Learning for Human Pose Estimation, Sun et al. https://arxiv.org/pdf/1902.09212v1.pdf Pose Guided Person Image Generation, Ma et al. https://arxiv.org/pdf/1705.09368.pdf 3. Mask R-CNN, He et al. https://arxiv.org/pdf/1703.06870.pdf 
+4. Simple Baselines for Human Pose Estimation and Tracking, Xiao et al. http://openaccess.thecvf.com/content_ECCV_2018/papers/Bin_Xiao_Simple_Baselines_for_ECCV_2018_paper.pdf 
+5. Kinematic Pose Rectification for Performance Analysis and Retrieval in Sports, Zecha et al. http://openaccess.thecvf.com/content_cvpr_2018_workshops/papers/w34/Zecha_Kinematic_Pose_Rectification_CVPR_2018_paper.pdf
